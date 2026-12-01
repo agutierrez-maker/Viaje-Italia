@@ -43,17 +43,22 @@ Esta función se puede utilizar para crear pruebas y comprobar automáticamente 
 A continuación se incluyen las capturas de pantalla que demuestran el desarrollo del proyecto.
 
 ### Fase 1: Gmail
-- Captura del envío de un correo entre las dos cuentas.
-- Captura de la creación del filtro de Gmail.
+- <img width="1380" height="771" alt="imatge" src="https://github.com/user-attachments/assets/fd05b8c8-70bc-43ae-a17f-626f4ac1d1d8" />
+
+-<img width="1316" height="760" alt="imatge" src="https://github.com/user-attachments/assets/9afda5bc-473b-4574-bd81-e5f5eb1a68f8" />
+
 
 ### Fase 2: Google Calendar
-- Captura de la creación del evento.
-- Captura de la invitación al compañero.
-- Captura del evento desde las dos cuentas.
+-<img width="1307" height="774" alt="imatge" src="https://github.com/user-attachments/assets/5ba26f46-ec96-4464-93e2-7616f9f00598" />
+
+<img width="1919" height="1032" alt="imatge" src="https://github.com/user-attachments/assets/95846a64-690b-4cd9-9e7c-d97067831808" />
+
+<img width="1380" height="771" alt="imatge" src="https://github.com/user-attachments/assets/4d831bb1-aec9-4e92-b806-9a83d286cdcf" />
+
 
 ### Fase 3: Google Sheets
-- Captura de la tabla de herramientas de Google.
-- Captura de las pruebas realizadas.
+https://docs.google.com/document/d/1Jv2Et7BCYQbcYkSbzddWxvMRFYL0VZJS0xNfx1C3PNU/edit?usp=sharing
+https://docs.google.com/document/d/1S6aPhfVLoNxsT4nJNkCYkv01iNyC8b0SyMAZP43J460/edit?usp=sharing
 
 ### Fase 4: Google Maps
 - Captura de la ruta creada en Google Maps.
@@ -64,9 +69,9 @@ A continuación se incluyen las capturas de pantalla que demuestran el desarroll
 
 ## 5. Enlace de Google Maps
 
-Aquí se encuentra la ruta creada con Google Maps:
+Aquí se encuentra la ruta creada con Google Maps: 
 
-**Enlace:** [PEGAR AQUÍ EL ENLACE DE GOOGLE MAPS]
+**Enlace:**https://www.google.com/maps/dir/41.3794304,2.146304/It%C3%A0lia/@42.638544,10.0712641,6.17z/data=!4m9!4m8!1m0!1m5!1m1!1s0x12d4fe82448dd203:0xe22cf55c24635e6f!2m2!1d12.56738!2d41.87194!3e0?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D
 
 ## 6. Enlace de Google Sheets
 

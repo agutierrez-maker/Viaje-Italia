@@ -77,38 +77,13 @@ Aquí se encuentra la ruta creada con Google Maps:
 
 Aquí se encuentra la hoja de cálculo utilizada para el proyecto:
 
-**Enlace:** [PEGAR AQUÍ EL ENLACE DE GOOGLE SHEETS]
+**Enlace:** https://docs.google.com/spreadsheets/d/1RKG1jIAvaNLlQUGa0SmIfVfk1Q19QRKseRRpO0nDoTo/edit?gid=0#gid=0
 
 ## 7. Lista completa de pruebas realizadas
 
-| Nº | Prueba | Resultado |
-|---|---|---|
-| 1 | Enviar un correo desde la primera cuenta a la segunda. | Pendiente |
-| 2 | Comprobar la recepción del correo. | Pendiente |
-| 3 | Crear un filtro en Gmail. | Pendiente |
-| 4 | Comprobar que el filtro funciona correctamente. | Pendiente |
-| 5 | Crear un evento en Google Calendar. | Pendiente |
-| 6 | Invitar a un compañero al evento. | Pendiente |
-| 7 | Comprobar la invitación desde la segunda cuenta. | Pendiente |
-| 8 | Crear la tabla de herramientas de Google. | Pendiente |
-| 9 | Comprobar el funcionamiento de la fórmula IF. | Pendiente |
-| 10 | Crear una ruta en Google Maps. | Pendiente |
-| 11 | Compartir la hoja de cálculo de Google Sheets. | Pendiente |
-| 12 | Crear el repositorio público en GitHub. | Pendiente |
-| 13 | Subir el archivo README.md. | Pendiente |
-| 14 | Añadir las capturas de pantalla. | Pendiente |
+https://docs.google.com/document/d/1S6aPhfVLoNxsT4nJNkCYkv01iNyC8b0SyMAZP43J460/edit?usp=sharing
 
-## 8. Compartir archivos: enlace público o personas concretas
-
-Compartir un archivo con cualquier persona que tenga el enlace permite que otras personas puedan acceder al documento sin necesidad de invitarlas individualmente, dependiendo de los permisos establecidos.
-
-En cambio, compartirlo con personas concretas significa que solamente las cuentas autorizadas pueden acceder al archivo.
-
-**Mi elección:**
-
-He elegido compartir el archivo con personas concretas porque permite controlar quién puede acceder al documento y ofrece mayor privacidad y seguridad.
-
-## 9. Conclusión
+## 8. Conclusión
 
 Con este proyecto he aprendido a utilizar diferentes herramientas de Google, como Gmail, Google Calendar, Google Sheets y Google Maps.
 

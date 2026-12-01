@@ -61,11 +61,7 @@ https://docs.google.com/document/d/1Jv2Et7BCYQbcYkSbzddWxvMRFYL0VZJS0xNfx1C3PNU/
 https://docs.google.com/document/d/1S6aPhfVLoNxsT4nJNkCYkv01iNyC8b0SyMAZP43J460/edit?usp=sharing
 
 ### Fase 4: Google Maps
-- Captura de la ruta creada en Google Maps.
-
-### Fase 5: GitHub
-- Captura del repositorio público.
-- Captura del archivo README.md.
+<img width="1920" height="1079" alt="imatge" src="https://github.com/user-attachments/assets/89e21e9a-423c-471c-b26e-7f6871869a4f" />
 
 ## 5. Enlace de Google Maps
 
